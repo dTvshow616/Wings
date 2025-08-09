@@ -1,0 +1,10 @@
+Idea principal: Asignaturas clasificadas por curso
+- Todo se guarda en archivos txt
+- Permite calcular con porcentajes así que necesito mini carpetas o algo
+- Podría hacer 28727 archivos lol
+
+- Quiero gráficos, aunque sean cutres
+
+OBJETIVOS ACTUALES:
+- Sistema de creación de Asignaturas
+- Sistema de subnotas o algo (Ítems)
